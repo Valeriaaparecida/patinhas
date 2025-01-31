@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\vaat\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\vaat\\.nuget\\packages"
+    ]
+  }
+}

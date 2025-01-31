@@ -1,0 +1,40 @@
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\appsettings.Development.json
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\appsettings.json
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\global.json
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\API DOG.exe
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\API DOG.deps.json
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\API DOG.runtimeconfig.json
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\API DOG.runtimeconfig.dev.json
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\API DOG.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\ref\API DOG.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\API DOG.pdb
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Microsoft.Bcl.HashCode.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Microsoft.OpenApi.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\MySqlConnector.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Newtonsoft.Json.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Pomelo.JsonObject.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vaat\My Private Documents\API DOG\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.csproj.AssemblyReference.cache
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.AssemblyInfoInputs.cache
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.AssemblyInfo.cs
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.csproj.CoreCompileInputs.cache
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\staticwebassets\API DOG.StaticWebAssets.Manifest.cache
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\staticwebassets\API DOG.StaticWebAssets.xml
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\scopedcss\bundle\API DOG.styles.css
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.RazorTargetAssemblyInfo.cache
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.csproj.CopyComplete
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.dll
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\ref\API DOG.dll
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.pdb
+C:\Users\vaat\My Private Documents\API DOG\obj\Debug\net5.0\API DOG.genruntimeconfig.cache
